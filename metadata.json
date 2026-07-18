@@ -1,0 +1,6 @@
+{
+  "name": "Blog Platform with Comments",
+  "description": "An elegant, fast, full-stack blogging platform where users can publish articles, participate in comment discussions, and manage posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
